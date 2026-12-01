@@ -564,7 +564,28 @@
         "2026-12-4": [
           { title: "Mass, Dinner, and Activities | Holy Trinity Church (Archangel Gabriel Parish)", time: "6:30 PM - 10:00 PM" }
         ],
-
+         "2026-12-6": [
+          { title: "Confession | Rogal Chapel", time: "7:30 PM" },
+          { title: "Mass | Rogal Chapel", time: "8:00 PM" }
+        ],
+        "2026-12-8": [
+          { title: "Catholic Newman Club Meeting | Rogal Chapel", time: "5:00 PM - 6:00 PM" }
+        ],
+        "2026-12-9": [
+          { title: "Prayer Group with CCO | Rogal Chapel", time: "9:00 AM" },
+          { title: "Eucharistic Adoration | Rogal Chapel", time: "6:00 PM - 7:30 PM" },
+          { title: "Christmas Party | Rogal Chapel", time: "7:30 PM" }
+        ],
+        "2026-12-10": [
+          { title: "Men's Group | Rogal Chapel", time: "12:30 PM - 2:00 PM" }
+        ],
+        "2026-12-11": [
+          { title: "Mass, Dinner, and Activities | Holy Trinity Church (Archangel Gabriel Parish)", time: "6:30 PM - 10:00 PM" }
+        ],
+         "2026-12-13": [
+          { title: "Confession | Rogal Chapel", time: "7:30 PM" },
+          { title: "Mass | Rogal Chapel", time: "8:00 PM" }
+        ],
       };
 
       const categoryMeta = {
@@ -590,7 +611,7 @@
         if (t.includes("men's group"))     return "mens";
         if (t.includes("bible study"))     return "bible";
         if (t.includes("newman club"))     return "newman";
-        if (t.includes("vigil") || t.includes("festival") || t.includes("easter") || t.includes("mini golf") || t.includes("game night") || t.includes("bonfire") || t.includes("cornhole") || t.includes("fest") || t.includes("halloween") || t.includes("kennywood") || t.includes("pumpkin") || t.includes("movie night") || t.includes("fall retreat") || t.includes("eucharistic adoration") || t.includes("saint anthony chapel") || t.includes("bowling") || t.includes("top golf")) return "special";
+        if (t.includes("vigil") || t.includes("festival") || t.includes("easter") || t.includes("mini golf") || t.includes("game night") || t.includes("bonfire") || t.includes("cornhole") || t.includes("fest") || t.includes("halloween") || t.includes("kennywood") || t.includes("pumpkin") || t.includes("movie night") || t.includes("fall retreat") || t.includes("eucharistic adoration") || t.includes("saint anthony chapel") || t.includes("bowling") || t.includes("christmas party") || t.includes("top golf")) return "special";
         return "other";
       }
 
@@ -693,7 +714,7 @@
             dayDiv.classList.add("event-day");
             const dotsDiv = document.createElement("div");
             dotsDiv.className = "event-dots";
-            const cats = [...new Set(filtered.map(e => getCategory(e.title)))].slice(0, 3);
+            const cats = filtered.map(e => getCategory(e.title)).slice(0, 3);
             cats.forEach(cat => {
               const dot = document.createElement("span");
               dot.className = "event-dot";
